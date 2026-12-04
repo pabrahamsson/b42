@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.5.20](https://github.com/pabrahamsson/b42/compare/v0.5.19...v0.5.20) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to 0383be1 ([#223](https://github.com/pabrahamsson/b42/issues/223)) ([2effdad](https://github.com/pabrahamsson/b42/commit/2effdad2d99cce8d13d413ccf082fbbec48d237b))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to 109db60 ([#221](https://github.com/pabrahamsson/b42/issues/221)) ([bf76821](https://github.com/pabrahamsson/b42/commit/bf76821d4e7946e7e293725f7fa9a821627b2c67))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to b1bbfdd ([#220](https://github.com/pabrahamsson/b42/issues/220)) ([1fdc4f0](https://github.com/pabrahamsson/b42/commit/1fdc4f0c81ca4ae96a36e262ab62b80078a78017))
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor docker tag to v0.171 ([#224](https://github.com/pabrahamsson/b42/issues/224)) ([628bbfa](https://github.com/pabrahamsson/b42/commit/628bbfad054be987d0d3a89241f4c55d88afa2db))
+
 ## [0.5.19](https://github.com/pabrahamsson/b42/compare/v0.5.18...v0.5.19) (2026-11-26)
 
 
