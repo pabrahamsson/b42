@@ -3,7 +3,7 @@ FROM quay.io/pabrahamsson/hugo-asciidoctor:0.172@sha256:74193dfea934d36d9ab3d5be
 ADD . /blog
 RUN hugo
 
-FROM quay.io/hummingbird/nginx:1.30@sha256:2286b49f0fbd694cb93a8391558e106c41f9712767e54c08c47f89b179a2ba59
+FROM quay.io/hummingbird/nginx:1.30@sha256:fcd0528377881799497db3a007d546d16779830167d189c13379ccd06e34381e
 
 LABEL org.opencontainers.image.source https://github.com/pabrahamsson/b42
 
