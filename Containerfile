@@ -1,4 +1,4 @@
-FROM quay.io/pabrahamsson/hugo-asciidoctor:0.172@sha256:0dd216049c55d48245febd26ead0151a88acdf146ef5b0274aa2a7c7afddc4e8 as BUILDER
+FROM quay.io/pabrahamsson/hugo-asciidoctor:0.172@sha256:19dd88dd635e25001ccffe7eb7c7d750bff4a8f8c19a88989b5b668397dfe618 as BUILDER
 
 ADD . /blog
 RUN hugo
