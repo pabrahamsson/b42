@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.5.21](https://github.com/pabrahamsson/b42/compare/v0.5.20...v0.5.21) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to 047971d ([#225](https://github.com/pabrahamsson/b42/issues/225)) ([c7b7c30](https://github.com/pabrahamsson/b42/commit/c7b7c30a141dbd8d475761f2ab0a53afcb500794))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to 16720b2 ([#235](https://github.com/pabrahamsson/b42/issues/235)) ([fb1e622](https://github.com/pabrahamsson/b42/commit/fb1e622bcd251de8a4106d5553f77732942c0f6b))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to 2286b49 ([#230](https://github.com/pabrahamsson/b42/issues/230)) ([d57d368](https://github.com/pabrahamsson/b42/commit/d57d3683e002edf41ac0938e768b6f465871b9c8))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to 24ce549 ([#236](https://github.com/pabrahamsson/b42/issues/236)) ([d5e4f61](https://github.com/pabrahamsson/b42/commit/d5e4f6112be2013bd4c130c297fe29d9bcbaaa1d))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to 6a1cb1c ([#234](https://github.com/pabrahamsson/b42/issues/234)) ([ede779f](https://github.com/pabrahamsson/b42/commit/ede779f843181084479ff2ad3fa06e9d0f007717))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to 9a5aeb7 ([#241](https://github.com/pabrahamsson/b42/issues/241)) ([729b60f](https://github.com/pabrahamsson/b42/commit/729b60f150dd704ca4a25b709cc92a554e9df196))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to cd80f7a ([#228](https://github.com/pabrahamsson/b42/issues/228)) ([7914d16](https://github.com/pabrahamsson/b42/commit/7914d1640705b615f207bb23f4adce89877786da))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to e83acc4 ([#239](https://github.com/pabrahamsson/b42/issues/239)) ([e33bee8](https://github.com/pabrahamsson/b42/commit/e33bee84f26f90d33588822d97e84997dbad244d))
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to fcd0528 ([#231](https://github.com/pabrahamsson/b42/issues/231)) ([9366a52](https://github.com/pabrahamsson/b42/commit/9366a5224a08ae791f512f28657ff21407594913))
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor docker tag to v0.172 ([#229](https://github.com/pabrahamsson/b42/issues/229)) ([11b1148](https://github.com/pabrahamsson/b42/commit/11b1148fa152e1ec7d3962bebb5ccee6c23385ba))
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor docker tag to v0.173 ([#240](https://github.com/pabrahamsson/b42/issues/240)) ([e71500a](https://github.com/pabrahamsson/b42/commit/e71500a6a7868a7f0cad82ac93256edcbcee5376))
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor:0.171 docker digest to 428c13f ([#226](https://github.com/pabrahamsson/b42/issues/226)) ([8601c23](https://github.com/pabrahamsson/b42/commit/8601c2387da80b6b9a58759b273c0f672d8b339b))
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor:0.171 docker digest to cf7b88e ([#227](https://github.com/pabrahamsson/b42/issues/227)) ([a4fcce3](https://github.com/pabrahamsson/b42/commit/a4fcce3f50e444f9af68f13fd7f07ae15b4fe0d1))
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor:0.172 docker digest to 0dd2160 ([#233](https://github.com/pabrahamsson/b42/issues/233)) ([a9cc4af](https://github.com/pabrahamsson/b42/commit/a9cc4afdd0ed6484d1dfae8a395b55908c26eef7))
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor:0.172 docker digest to 19dd88d ([#237](https://github.com/pabrahamsson/b42/issues/237)) ([1648ac8](https://github.com/pabrahamsson/b42/commit/1648ac8e949a43d30d0a9f86558de4a621dcedc1))
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor:0.172 docker digest to be5479d ([#238](https://github.com/pabrahamsson/b42/issues/238)) ([5c524ad](https://github.com/pabrahamsson/b42/commit/5c524ad8e8c52396fb6f7ec24adfde86e3bc7746))
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor:0.172 docker digest to e329172 ([#232](https://github.com/pabrahamsson/b42/issues/232)) ([21bcb3e](https://github.com/pabrahamsson/b42/commit/21bcb3e3964e35a183a75bab5abaa832703fdc96))
+
 ## [0.5.20](https://github.com/pabrahamsson/b42/compare/v0.5.19...v0.5.20) (2026-12-04)
 
 
