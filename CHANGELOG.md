@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.22](https://github.com/pabrahamsson/b42/compare/v0.5.21...v0.5.22) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update quay.io/hummingbird/nginx:1.30 docker digest to 917d9a1 ([#243](https://github.com/pabrahamsson/b42/issues/243)) ([051a484](https://github.com/pabrahamsson/b42/commit/051a48440d476715e4c18c8efd23c482e7ac9a32))
+
 ## [0.5.21](https://github.com/pabrahamsson/b42/compare/v0.5.20...v0.5.21) (2026-12-23)
 
 
