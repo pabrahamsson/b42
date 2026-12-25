@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.23](https://github.com/pabrahamsson/b42/compare/v0.5.22...v0.5.23) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update quay.io/pabrahamsson/hugo-asciidoctor:0.173 docker digest to 1b5134f ([#246](https://github.com/pabrahamsson/b42/issues/246)) ([1fbcd01](https://github.com/pabrahamsson/b42/commit/1fbcd0186292e674c19859c41206acc3331c0dff))
+
 ## [0.5.22](https://github.com/pabrahamsson/b42/compare/v0.5.21...v0.5.22) (2026-12-24)
 
 
